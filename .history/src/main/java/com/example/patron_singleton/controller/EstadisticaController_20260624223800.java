@@ -1,0 +1,19 @@
+package com.example.patron_singleton.controller;
+
+import com.example.patron_singleton.service.EstadisticaService;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+import java.util.Map;
+
+@RestController
+@RequestMapping("/estadisticas")
+public class EstadisticaController {
+
+    private final EstadisticaService estadisticaService;
+
+    public EstadisticaController(EstadisticaService estadisticaService) {
+        this.estadisticaService = estadisticaService;
+    }
+    
+}
